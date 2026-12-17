@@ -1,57 +1,59 @@
-# LC Java Problems: Daily LeetCode Solutions in Java
+<div align="center">
 
-Welcome to **LC_Java_Problems**! This repository is my personal journey and commitment to mastering Data Structures and Algorithms by solving LeetCode problems daily in Java. Here, you will find my daily solutions, organized by day, with the goal of tracking my progress, reinforcing my learning, and making revision easier.
+# LeetCode Solutions in Java
 
-## 🚀 Why This Repository?
+A daily log of data structures and algorithms practice, written in Java.
 
-- **Consistency & Discipline:** Solving problems every day builds strong problem-solving skills and keeps my mind sharp.
-- **Progress Tracking:** Each folder represents a day of practice, making it easy to see my growth over time.
-- **Revision Friendly:** All solutions are neatly organized for quick revision before interviews or contests.
-- **Sharing Knowledge:** I hope my solutions help others who are also on their DSA journey!
+<a href="https://leetcode.com/u/DINESH_R12/"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=D4AF37"/></a>
+<img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=D4AF37"/>
+<img src="https://img.shields.io/badge/Solutions-116-000000?style=for-the-badge&labelColor=000000&color=D4AF37"/>
 
-## 📁 Repository Structure
-
-```
-LC_Java_Problems/
-  ├── Day1/
-  ├── Day2/
-  ├── ...
-  ├── DayXX/
-  └── README.md
-```
-- Each `DayXX` folder contains Java solutions for the problems I solved on that day.
-- Solutions are written in clean, readable Java code, often with multiple approaches and comments for clarity.
-
-## 📝 How I Work
-
-- **Daily Commitment:** I solve at least one LeetCode problem every day, no matter how busy I am.
-- **Variety:** I cover a mix of easy, medium, and hard problems, spanning different topics (arrays, strings, trees, DP, etc.).
-- **Learning Focus:** I revisit and revise tricky problems to ensure deep understanding, not just memorization.
-- **Documentation:** I add comments and explanations to my code to make it easy for anyone (including future me!) to understand.
-
-## 🌱 My Motivation
-
-I believe that consistency is the key to mastery. This repository is a testament to my dedication and passion for coding. By sharing my journey publicly, I hold myself accountable and hopefully inspire others to do the same.
-
-## 🤝 How You Can Use This Repo
-
-- **For Learners:** Browse through the daily folders to find solutions and approaches to common LeetCode problems.
-- **For Revision:** Use this as a quick reference before interviews or coding rounds.
-- **For Collaboration:** Feel free to fork, star, or suggest improvements. Let's grow together!
-
-## 📅 Progress
-
-- **Ongoing Dedication:** This is a continuous journey—new solutions are added regularly as I keep pushing myself to grow and improve every day.
-- **Language:** Java
-- **Platform:** [LeetCode](https://leetcode.com/)
-
-## 📬 Connect
-
-- [LinkedIn](https://www.linkedin.com/in/dinesh-r12/)
-- [LeetCode](https://leetcode.com/u/DINESH_R12/)
+</div>
 
 ---
 
-> "Success is the sum of small efforts, repeated day in and day out." – Robert Collier
+## Overview
 
-Thank you for visiting! If you find this helpful, please star the repo and follow my journey. Happy coding! 🚀
+This repository records problems I solved on LeetCode, one practice day at a time. Each `DayN` file holds one self-contained solution class, as submitted on LeetCode. The aim is steady practice, clear code that I can revise quickly, and a record of progress over time.
+
+## Structure
+
+```
+LC_Java_Problems/
+├── Day1        # Two Sum
+├── Day2
+├── ...
+├── Day124      # Trapping Rain Water
+└── README.md
+```
+
+The latest solutions open with a short header that names the problem, its difficulty and the approach, with time and space complexity.
+
+## Topics Covered
+
+| Topic | Selected problems |
+| --- | --- |
+| Two pointers | [Container With Most Water](Day123) · [Trapping Rain Water](Day124) · [Move Zeroes](Day14) |
+| Sliding window | [Longest Substring Without Repeating Characters](Day67) · [Fruit Into Baskets](Day64) · [Maximum Average Subarray I](Day21) |
+| Bit manipulation | [Bitwise ORs of Subarrays](Day61) · [Smallest Subarrays With Maximum Bitwise OR](Day59) · [Minimum Bit Flips to Convert Number](Day62) |
+| Linked lists | [Swap Nodes in Pairs](Day111) · [Odd Even Linked List](Day42) · [Intersection of Two Linked Lists](Day33) |
+| Trees | [Recover Binary Search Tree](Day93) · [Binary Tree Level Order Traversal](Day48) · [Convert Sorted Array to Binary Search Tree](Day78) · [Symmetric Tree](Day91) |
+| Matrices | [Valid Sudoku](Day90) · [Spiral Matrix II](Day94) · [Count Square Submatrices with All Ones](Day80) · [Count Submatrices With All Ones](Day81) |
+| Dynamic programming | [Triangle](Day114) · [Minimum Score Triangulation of Polygon](Day118) · [New 21 Game](Day77) · [Soup Servings](Day68) |
+| Strings and parsing | [String to Integer (atoi)](Day97) · [Fraction to Recurring Decimal](Day113) · [Compare Version Numbers](Day112) · [Vowel Spellchecker](Day105) |
+| Design | [Design a Food Rating System](Day107) · [Design Spreadsheet](Day109) |
+| Math | [Sqrt(x)](Day10) · [Power of Three](Day24) · [Reordered Power of 2](Day70) |
+
+## Approach
+
+- Start with a correct baseline, then improve time and space complexity where it matters.
+- Prefer readable code over clever code: clear names, early returns and small helper methods.
+- Revisit problems that took more than one attempt, and record the key insight in a comment.
+
+## Using This Repository
+
+Each file is the class LeetCode expects for that problem (usually `Solution`, or the named class for design problems). To run one, paste it into the matching problem on LeetCode, or save it as a `.java` file named after the class and call it from your own `main` method.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/dineshdinz12) · [LeetCode](https://leetcode.com/u/DINESH_R12/) · [Portfolio](https://www.dineshdinz.dev/) · [GitHub](https://github.com/dineshdinz12)
